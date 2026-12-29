@@ -1,0 +1,69 @@
+.........FF.......F.................F................................... [ 73%]
+..FF.......F....FFFFFF....                                               [100%]
+=================================== FAILURES ===================================
+E   AssertionError: status 500 != 422: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+    assert 500 == 422
+     +  where 500 = <Response [500]>.status_code
+[1m[31m/home/claude/w/run/stlab04_assignment/conftest.py[0m:25: AssertionError: status 500 != 422: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+E   AssertionError: status 500 != 422: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+    assert 500 == 422
+     +  where 500 = <Response [500]>.status_code
+[1m[31m/home/claude/w/run/stlab04_assignment/conftest.py[0m:25: AssertionError: status 500 != 422: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+E   assert True is False
+[1m[31m/home/claude/w/run/stlab04_assignment/test_dishes.py[0m:63: assert True is False
+E   AssertionError: status 204 != 403: 
+    assert 204 == 403
+     +  where 204 = <Response [204]>.status_code
+[1m[31m/home/claude/w/run/stlab04_assignment/conftest.py[0m:25: AssertionError: status 204 != 403:
+E   assert (3, 1) == (5, 1)
+      
+      At index 0 diff: 3 != 5
+      Use -v to get more diff
+[1m[31m/home/claude/w/run/stlab04_assignment/test_orders.py[0m:67: assert (3, 1) == (5, 1)
+E   AssertionError: assert 3 == 5
+     +  where 3 = stock_of(<conftest.ApiClient object at 0x7f761bb64050>, {'id': 42, 'name': 'Món test 44-b692da96', 'category': 'SNACK', 'price': 25000, ...})
+[1m[31m/home/claude/w/run/stlab04_assignment/test_orders.py[0m:73: AssertionError: assert 3 == 5
+E   AssertionError: status 200 != 403: {"id":14,"student_id":1,"status":"CANCELLED","items":[{"dish_id":49,"quantity":2,"unit_price":25000,"line_total":50000}],"total":50000,"created_at":"2026-12-22T04:39:50+00:00"}
+    assert 200 == 403
+     +  where 200 = <Response [200]>.status_code
+[1m[31m/home/claude/w/run/stlab04_assignment/conftest.py[0m:25: AssertionError: status 200 != 403: {"id":14,"student_id":1,"status":"CANCELLED","items":[{"dish_id":49,"quantity":2,"unit_price":25000,"line_total":50000}],"total":50000,"created_at":"2026-12-22T04:39:50+00:00"}
+E   AssertionError: status 500 != 409: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+    assert 500 == 409
+     +  where 500 = <Response [500]>.status_code
+[1m[31m/home/claude/w/run/stlab04_assignment/conftest.py[0m:25: AssertionError: status 500 != 409: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+E   AssertionError: status 200 != 409: {"id":20,"student_id":1,"status":null,"items":[{"dish_id":55,"quantity":1,"unit_price":25000,"line_total":25000}],"total":25000,"created_at":"2026-12-22T04:39:50+00:00"}
+    assert 200 == 409
+     +  where 200 = <Response [200]>.status_code
+[1m[31m/home/claude/w/run/stlab04_assignment/conftest.py[0m:25: AssertionError: status 200 != 409: {"id":20,"student_id":1,"status":null,"items":[{"dish_id":55,"quantity":1,"unit_price":25000,"line_total":25000}],"total":25000,"created_at":"2026-12-22T04:39:50+00:00"}
+E   AssertionError: 500: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+    assert 500 < 500
+     +  where 500 = <Response [500]>.status_code
+[1m[31m/home/claude/w/run/stlab04_assignment/test_orders.py[0m:160: AssertionError: 500: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+E   AssertionError: 500: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+    assert 500 < 500
+     +  where 500 = <Response [500]>.status_code
+[1m[31m/home/claude/w/run/stlab04_assignment/test_orders.py[0m:160: AssertionError: 500: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+E   AssertionError: 500: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+    assert 500 < 500
+     +  where 500 = <Response [500]>.status_code
+[1m[31m/home/claude/w/run/stlab04_assignment/test_orders.py[0m:160: AssertionError: 500: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+E   AssertionError: 500: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+    assert 500 < 500
+     +  where 500 = <Response [500]>.status_code
+[1m[31m/home/claude/w/run/stlab04_assignment/test_orders.py[0m:160: AssertionError: 500: {"error":{"code":"INTERNAL_ERROR","message":"Lỗi máy chủ"}}
+- Generated html report: file:///home/claude/w/run/stlab04_assignment/reports/v1/pytest_report.html -
+=========================== short test summary info ============================
+FAILED test_dishes.py::TestReq01Pagination::test_negative_invalid_paging_returns_422[limit-abc]
+FAILED test_dishes.py::TestReq01Pagination::test_negative_invalid_paging_returns_422[limit-]
+FAILED test_dishes.py::TestReq03DishDetail::test_edge_available_follows_stock[0-False]
+FAILED test_staff.py::TestReq05StaffOnly::test_negative_auth_student_cannot_delete
+FAILED test_orders.py::TestReq09Stock::test_negative_over_stock_keeps_all_stock
+FAILED test_orders.py::TestReq09Stock::test_negative_unknown_dish_keeps_stock
+FAILED test_orders.py::TestReq11Cancel::test_negative_auth_other_student_cannot_cancel
+FAILED test_orders.py::TestReq12StatusAndContract::test_edge_done_order_without_status_returns_409[body0]
+FAILED test_orders.py::TestReq12StatusAndContract::test_edge_done_order_without_status_returns_409[body1]
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_bad_request_never_5xx[GET-/dishes-kwargs0]
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_bad_request_never_5xx[GET-/dishes-kwargs1]
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_bad_request_never_5xx[GET-/dishes-kwargs2]
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_bad_request_never_5xx[GET-/dishes/%C2%B2-kwargs3]
+13 failed, 85 passed in 1.40s

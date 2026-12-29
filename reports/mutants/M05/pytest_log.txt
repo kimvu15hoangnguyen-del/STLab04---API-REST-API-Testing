@@ -1,0 +1,11 @@
+...............................................F........................ [ 73%]
+..........................                                               [100%]
+=================================== FAILURES ===================================
+E   AssertionError: status 201 != 422: {"id":25,"name":"Món test 19-da1cd994","category":"SNACK","price":1500,"stock":10,"available":true}
+    assert 201 == 422
+     +  where 201 = <Response [201]>.status_code
+[1m[31m/home/claude/w/run/stlab04_assignment/conftest.py[0m:25: AssertionError: status 201 != 422: {"id":25,"name":"Món test 19-da1cd994","category":"SNACK","price":1500,"stock":10,"available":true}
+- Generated html report: file:///home/claude/w/run/stlab04_assignment/reports/mutants/M05/pytest_report.html -
+=========================== short test summary info ============================
+FAILED test_staff.py::TestReq06CreateDish::test_negative_invalid_field_returns_422[price-1500]
+1 failed, 97 passed in 1.46s

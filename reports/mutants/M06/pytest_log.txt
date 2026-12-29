@@ -1,0 +1,11 @@
+...............................F........................................ [ 73%]
+..........................                                               [100%]
+=================================== FAILURES ===================================
+E   AssertionError: status 200 != 429: {"access_token":"16e2f769876db3cdda3775fc7f8feb19","token_type":"bearer","role":"STUDENT"}
+    assert 200 == 429
+     +  where 200 = <Response [200]>.status_code
+[1m[31m/home/claude/w/run/stlab04_assignment/conftest.py[0m:25: AssertionError: status 200 != 429: {"access_token":"16e2f769876db3cdda3775fc7f8feb19","token_type":"bearer","role":"STUDENT"}
+- Generated html report: file:///home/claude/w/run/stlab04_assignment/reports/mutants/M06/pytest_report.html -
+=========================== short test summary info ============================
+FAILED test_staff.py::TestReq04Login::test_edge_auth_lock_after_3_wrong_passwords
+1 failed, 97 passed in 1.34s

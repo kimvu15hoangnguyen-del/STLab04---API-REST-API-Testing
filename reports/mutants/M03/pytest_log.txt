@@ -1,0 +1,15 @@
+............................................................F.F......... [ 73%]
+..........................                                               [100%]
+=================================== FAILURES ===================================
+E   AssertionError: assert (50000, 'PENDING', 1) == (85000, 'PENDING', 1)
+      
+      At index 0 diff: 50000 != 85000
+      Use -v to get more diff
+[1m[31m/home/claude/w/run/stlab04_assignment/test_orders.py[0m:23: AssertionError: assert (50000, 'PENDING', 1) == (85000, 'PENDING', 1)
+E   assert 25000 == (25000 * 10)
+[1m[31m/home/claude/w/run/stlab04_assignment/test_orders.py[0m:28: assert 25000 == (25000 * 10)
+- Generated html report: file:///home/claude/w/run/stlab04_assignment/reports/mutants/M03/pytest_report.html -
+=========================== short test summary info ============================
+FAILED test_orders.py::TestReq08CreateOrder::test_positive_order_totals_and_location
+FAILED test_orders.py::TestReq08CreateOrder::test_edge_quantity_boundaries[10]
+2 failed, 96 passed in 1.32s

@@ -1,0 +1,4 @@
+........................................................................ [ 73%]
+..........................                                               [100%]
+- Generated html report: file:///home/claude/w/run/stlab04_assignment/reports/v2/pytest_report.html -
+98 passed in 1.11s

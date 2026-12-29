@@ -1,0 +1,7 @@
+﻿mutant,thay_doi,killed,so_test_fail,req_phat_hien,test_vi_du
+M01,available dùng >= thay vì >,YES,1,REQ-03,test_edge_available_follows_stock[0-False]
+M02,Bỏ kiểm tra chủ đơn ở GET /orders/{id},YES,1,REQ-10,test_negative_auth_other_student_gets_403
+M03,total cộng unit_price thay vì line_total,YES,2,REQ-08,test_positive_order_totals_and_location
+M04,Hủy đơn không trả lại kho,YES,2,REQ-11,test_positive_owner_cancel_returns_stock
+M05,Bỏ luật giá chia hết cho 1.000,YES,1,REQ-06,test_negative_invalid_field_returns_422[price-1500]
+M06,Khóa sau 4 lần sai thay vì 3,YES,1,REQ-04,test_edge_auth_lock_after_3_wrong_passwords

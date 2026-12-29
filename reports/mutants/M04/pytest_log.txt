@@ -1,0 +1,14 @@
+........................................................................ [ 73%]
+.........FF...............                                               [100%]
+=================================== FAILURES ===================================
+E   AssertionError: assert 3 == 5
+     +  where 3 = stock_of(<conftest.ApiClient object at 0x7efc881b43e0>, {'id': 47, 'name': 'Món test 49-a188bca6', 'category': 'SNACK', 'price': 25000, ...})
+[1m[31m/home/claude/w/run/stlab04_assignment/test_orders.py[0m:101: AssertionError: assert 3 == 5
+E   AssertionError: assert 3 == 5
+     +  where 3 = stock_of(<conftest.ApiClient object at 0x7efc881b43e0>, {'id': 48, 'name': 'Món test 50-734fca31', 'category': 'SNACK', 'price': 25000, ...})
+[1m[31m/home/claude/w/run/stlab04_assignment/test_orders.py[0m:108: AssertionError: assert 3 == 5
+- Generated html report: file:///home/claude/w/run/stlab04_assignment/reports/mutants/M04/pytest_report.html -
+=========================== short test summary info ============================
+FAILED test_orders.py::TestReq11Cancel::test_positive_owner_cancel_returns_stock
+FAILED test_orders.py::TestReq11Cancel::test_edge_cancel_twice_returns_409_stock_once
+2 failed, 96 passed in 1.46s

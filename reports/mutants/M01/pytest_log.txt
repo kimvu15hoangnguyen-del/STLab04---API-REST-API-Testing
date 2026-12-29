@@ -1,0 +1,9 @@
+..................F..................................................... [ 73%]
+..........................                                               [100%]
+=================================== FAILURES ===================================
+E   assert True is False
+[1m[31m/home/claude/w/run/stlab04_assignment/test_dishes.py[0m:63: assert True is False
+- Generated html report: file:///home/claude/w/run/stlab04_assignment/reports/mutants/M01/pytest_report.html -
+=========================== short test summary info ============================
+FAILED test_dishes.py::TestReq03DishDetail::test_edge_available_follows_stock[0-False]
+1 failed, 97 passed in 1.15s
